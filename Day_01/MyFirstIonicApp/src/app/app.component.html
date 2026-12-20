@@ -1,0 +1,39 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>My Ionic Student App</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <h1>Welcome {{ student.name }} !</h1>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Student Profile</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <p><b>Name:</b> {{ student.name }}</p>
+
+      <p><b>Course:</b> {{ student.course }}</p>
+
+      <p><b>Completed Days:</b> {{ student.completedDays }}</p>
+
+      <h2>My Skills</h2>
+
+      <ion-list>
+        <ion-item *ngFor="let skill of student.skills">
+          {{ skill }}
+        </ion-item>
+      </ion-list>
+
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="block" color="success">
+    Learning Started
+  </ion-button>
+
+</ion-content>
