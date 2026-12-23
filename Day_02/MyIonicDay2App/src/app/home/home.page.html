@@ -1,0 +1,88 @@
+<ion-header>
+  <ion-toolbar class="custom-toolbar">
+    <ion-title>My Task Manager</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="dashboard-content">
+
+  <div class="welcome-section">
+    <h1>Hello! 👋</h1>
+    <p>Welcome back! Let's complete your tasks.</p>
+  </div>
+
+  <ion-card class="summary-card">
+    <ion-card-content>
+      <div class="summary-info">
+        <div>
+          <p class="summary-label">Total Tasks</p>
+          <h1>04</h1>
+          <span>Keep going! 🚀</span>
+        </div>
+
+        <div class="summary-icon">
+          <ion-icon name="clipboard-outline"></ion-icon>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <div class="section-heading">
+    <h2>Today's Tasks</h2>
+    <span>4 Tasks</span>
+  </div>
+
+  <ion-list class="task-list">
+
+    <ion-item class="task-item">
+      <div class="task-icon completed-icon" slot="start">
+        <ion-icon name="logo-html5"></ion-icon>
+      </div>
+      <ion-label>
+        <h3>Learn HTML</h3>
+        <p>Complete HTML basics</p>
+      </ion-label>
+      <ion-badge color="success">Completed</ion-badge>
+    </ion-item>
+
+    <ion-item class="task-item">
+      <div class="task-icon completed-icon" slot="start">
+        <ion-icon name="logo-css3"></ion-icon>
+      </div>
+      <ion-label>
+        <h3>Learn CSS</h3>
+        <p>Practice CSS styling</p>
+      </ion-label>
+      <ion-badge color="success">Completed</ion-badge>
+    </ion-item>
+
+    <ion-item class="task-item">
+      <div class="task-icon pending-icon" slot="start">
+        <ion-icon name="logo-angular"></ion-icon>
+      </div>
+      <ion-label>
+        <h3>Learn Angular</h3>
+        <p>Understand Angular basics</p>
+      </ion-label>
+      <ion-badge color="warning">Pending</ion-badge>
+    </ion-item>
+
+    <ion-item class="task-item">
+      <div class="task-icon pending-icon" slot="start">
+        <ion-icon name="phone-portrait-outline"></ion-icon>
+      </div>
+      <ion-label>
+        <h3>Learn Ionic</h3>
+        <p>Build Ionic UI components</p>
+      </ion-label>
+      <ion-badge color="warning">Pending</ion-badge>
+    </ion-item>
+
+  </ion-list>
+
+  <ion-button expand="block" class="add-task-button">
+    <ion-icon name="add-circle-outline" slot="start"></ion-icon>
+    Add New Task
+  </ion-button>
+
+</ion-content>
