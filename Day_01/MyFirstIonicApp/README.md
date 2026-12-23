@@ -106,4 +106,4 @@ Day 1 – Ionic Development Training Practical Completed.
 
 Tushar
 
-**Learning Ionic Development step by step.**
+**Learning Ionic Development step by step.**    
