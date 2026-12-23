@@ -107,3 +107,9 @@ Day 1 – Ionic Development Training Practical Completed.
 Tushar
 
 **Learning Ionic Development step by step.**    
+
+## 🚀 Live Demo
+
+My Ionic Student App is deployed on Netlify.
+
+**Live Website:** https://fascinating-sprinkles-bdc722.netlify.app
