@@ -1,0 +1,118 @@
+<ion-header>
+  <ion-toolbar class="custom-toolbar">
+    <ion-title>My Task Manager</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="dashboard-content">
+
+  <div class="welcome-section">
+    <h1>Hello! 👋</h1>
+    <p>Welcome back! Let's complete your tasks.</p>
+  </div>
+
+  <!-- Summary Card -->
+  <ion-card class="summary-card">
+    <ion-card-content>
+      <div class="summary-info">
+        <div>
+          <p class="summary-label">Total Tasks</p>
+
+          <h1>
+            {{ totalTasks < 10 ? '0' + totalTasks : totalTasks }}
+          </h1>
+
+          <span>Keep going! 🚀</span>
+
+          <p class="completed-text">
+            Completed: {{ completedTasks }}
+          </p>
+
+          <p class="pending-text">
+            Pending: {{ pendingTasks }}
+          </p>
+        </div>
+
+        <div class="summary-icon">
+          <ion-icon name="clipboard-outline"></ion-icon>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Today's Tasks -->
+  <div class="section-heading">
+    <h2>Today's Tasks</h2>
+    <span>{{ totalTasks }} Tasks</span>
+  </div>
+
+  <ion-list class="task-list">
+
+    <!-- Dynamic Task List -->
+    <ion-item class="task-item" *ngFor="let task of tasks">
+
+      <div
+        class="task-icon"
+        [class.completed-icon]="task.completed"
+        [class.pending-icon]="!task.completed"
+        slot="start">
+
+        <ion-icon
+          [name]="
+            task.title === 'Learn HTML' ? 'logo-html5' :
+            task.title === 'Learn CSS' ? 'logo-css3' :
+            task.title === 'Learn Angular' ? 'logo-angular' :
+            'phone-portrait-outline'
+          ">
+        </ion-icon>
+
+      </div>
+
+      <ion-label>
+        <h3>{{ task.title }}</h3>
+        <p>{{ task.description }}</p>
+      </ion-label>
+
+      <!-- Task Status -->
+      <ion-badge [color]="task.completed ? 'success' : 'warning'">
+        {{ task.completed ? 'Completed' : 'Pending' }}
+      </ion-badge>
+
+      <!-- Complete Button -->
+      <ion-button
+        *ngIf="!task.completed"
+        fill="clear"
+        color="success"
+        (click)="completeTask(task.id)">
+
+        <ion-icon name="checkmark-outline"></ion-icon>
+
+      </ion-button>
+
+      <!-- Delete Button -->
+      <ion-button
+        fill="clear"
+        color="danger"
+        (click)="deleteTask(task.id)">
+
+        <ion-icon name="trash-outline"></ion-icon>
+
+      </ion-button>
+
+    </ion-item>
+
+  </ion-list>
+
+  <!-- Add New Task Button -->
+  <ion-button
+    expand="block"
+    class="add-task-button"
+    (click)="addTask()">
+
+    <ion-icon name="add-circle-outline" slot="start"></ion-icon>
+
+    Add New Task
+
+  </ion-button>
+
+</ion-content>

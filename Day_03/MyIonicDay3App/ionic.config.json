@@ -1,0 +1,7 @@
+{
+  "name": "MyIonicDay2App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
